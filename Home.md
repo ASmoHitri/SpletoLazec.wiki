@@ -1,4 +1,4 @@
--> DB dockerfile/image (Maja)  
+-> DB dockerfile/image (Maja)  OK
 -> Python knjižnice za delo z bazami (psycopg2)  
 -> frontier (Kako naredimo najbolj optimlano, implemtacija)  
 -> duplicates + bonus (Gal)  
