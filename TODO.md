@@ -9,7 +9,8 @@
 * redirections  
   * treba jih je pohandlat  
   * lahko se uporabi HEAD request da se predhodno preveri
-* robots.txt - funkcijo, da prebere  
+* robots.txt - funkcijo, da prebere
+  * če v njem definiran sitemap, je vse te strani za dodati v frontier + pazi v bazi sta dva ločena fielda robots content in sitemap content ---> se ju nekako loči ali je sitemap content podvojena zadeva ubistvu?  
 * spider traps in url sanitizer  
 * kanonizacija  
 * report (sprotno delo) - VZPOSTAVI GOOLE DOCS  
