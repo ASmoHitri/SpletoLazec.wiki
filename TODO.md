@@ -6,6 +6,7 @@
   * pove, katere datoteke so za shranit 
   * za fetchanje najbolje knjižnica requests (http://www.python-requests.org/en/latest/api/#classes)   
 * fetchanje in shranjevanje datotek  
+  * (Maja) Če prav vidim, je mišljeno da se vsebina shranjuje kar v bazo (data field tabeli page_data v shemi baze)
 * redirections  
   * treba jih je pohandlat  
   * lahko se uporabi HEAD request da se predhodno preveri
