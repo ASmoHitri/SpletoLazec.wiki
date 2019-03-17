@@ -3,7 +3,8 @@
 * frontier (Kako naredimo najbolj optimlano, implemtacija)  
 * duplicates + bonus (Gal)  
 * fetchanje, parsanje + headless browser  
-  * pove, katere datoteke so za shranit  
+  * pove, katere datoteke so za shranit 
+  * za fetchanje najbolje knjižnica requests (http://www.python-requests.org/en/latest/api/#classes)   
 * fetchanje in shranjevanje datotek  
 * redirections  
   * treba jih je pohandlat  
