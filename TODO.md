@@ -1,6 +1,8 @@
 * DB dockerfile/image (Maja)  OK  
 * Python knjižnice za delo z bazami (psycopg2)  
-* frontier (Kako naredimo najbolj optimlano, implemtacija)  
+* frontier (Kako naredimo najbolj optimlano, implemtacija):
+  + za frontier posebna tabela --> id iz page naj bo tu secondary page
+  + doda se še event da se syncata
 * duplicates + bonus (Gal)  
 * fetchanje, parsanje + headless browser  
   * pove, katere datoteke so za shranit 
