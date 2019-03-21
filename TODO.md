@@ -18,6 +18,7 @@
 * multiple workers (paralerizacija)  
   * ubistvu ni nujno da zadeva objektna, ena od možnih rešitev: https://www.shanelynn.ie/using-python-threading-for-multiple-results-queue/
   * threading: https://docs.python.org/3.7/library/threading.html
+* doamin delay
   
 
 
