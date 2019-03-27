@@ -1,0 +1,7 @@
+- v site je za dodat 3 stolpce: delay(integer), next_access_time(timestamp/integer), occupied(bool)
+- @Jan: fetchanje/branje iz baze + robot sporoča crawlerju ali ga lahko fetcha (delay) -- če ne gre crawler na drug url, pa sprosti tistega ki imel prej (to dela v mainu)
+- strani ki se jih ne sme pregledat dodamo nov type code v page (FORBIDEN) --> v main, po klicu robots 
+- nova tabela za frontier + triggerji iz page na frontier
+- nov type code PROCESSING
+- @Maja popravi get urls
+- @Gal shranjevanje in fetchanje fileov
